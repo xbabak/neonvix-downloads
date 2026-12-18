@@ -1,7 +1,7 @@
 # NeonVix IPTV Player for Mac: downloads
 
 Signed (Developer ID) and notarized builds of NeonVix IPTV Player for Mac, a free IPTV player.
-Get the latest from [Releases](https://github.com/xbabak/neonvix-releases/releases/latest) or
+Get the latest from [Releases](https://github.com/xbabak/neonvix-downloads/releases/latest) or
 from [neonvix.com](https://neonvix.com). Installed apps update themselves from here.
 
 NeonVix is a player only: it does not provide any channels, playlists or subscriptions.
